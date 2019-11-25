@@ -32,7 +32,7 @@
 /addPassenger/{chassi}
 /removePassenger/{chassi}
 /addPassenger/{chassi}/{number}
-/removePassenger/{number}
+/removePassenger/{chassi}/{number}
 ```
 
 #### Delete
