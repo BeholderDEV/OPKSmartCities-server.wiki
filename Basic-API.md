@@ -7,7 +7,9 @@
 ---
 ### Bus
 #### Base : 
-`/buses`
+```
+/buses
+```
 #### Get
 
 ```
